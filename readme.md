@@ -1,5 +1,7 @@
 # SIMPLE FPS GAME
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 WEBGL 3D FPS Game built with Three.js. Test your reflexes against a challenging boss in this simple yet engaging shooter!
 
 ## 🌟 Project Highlights
